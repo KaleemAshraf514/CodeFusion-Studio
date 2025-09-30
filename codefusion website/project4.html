@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Enterprise Dashboard - CodeFusion Studio</title>
+    <meta name="description" content="Analytics and management platform for enterprise businesses. Built with Vue.js, Python, and PostgreSQL.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="codefusion logo.png">
+    <link rel="shortcut icon" type="image/png" href="codefusion logo.png">
+    <link rel="apple-touch-icon" href="codefusion logo.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Project Page Specific Styles */
+        /* Hero section now uses main website's hero classes */
+        
+        /* Creative Project Showcase */
+        .project-showcase {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+        }
+        
+        .showcase-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .showcase-text h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+            animation: fadeInLeft 1s ease-out;
+        }
+        
+        .showcase-text p {
+            font-size: 1.1rem;
+            color: #ccc;
+            line-height: 1.6;
+            animation: fadeInLeft 1s ease-out 0.2s both;
+        }
+        
+        .project-image-container {
+            position: relative;
+            animation: fadeInRight 1s ease-out 0.4s both;
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 350px;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+            transition: all 0.4s ease;
+        }
+        
+        .project-image:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg) scale(1.05);
+        }
+        
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .project-image:hover .image-overlay {
+            opacity: 1;
+        }
+        
+        .overlay-content {
+            text-align: center;
+            color: white;
+        }
+        
+        .overlay-content i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .overlay-content span {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .project-content {
+            padding: 80px 0;
+            background: #0a0a0a;
+        }
+        
+        .content-section {
+            margin-bottom: 4rem;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: white;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+        
+        /* Enhanced Project Overview Section */
+        .problem-solution-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .problem-card, .solution-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .problem-card {
+            animation-delay: 0.2s;
+        }
+
+        .solution-card {
+            animation-delay: 0.4s;
+        }
+
+        .problem-card::before, .solution-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .problem-card:hover::before, .solution-card:hover::before {
+            left: 100%;
+        }
+
+        .problem-card:hover, .solution-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+        }
+
+        .problem-card .card-title {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .solution-card .card-title {
+            background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .card-content {
+            color: #e0e0e0;
+            line-height: 1.8;
+        }
+
+        .card-content ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .card-content li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 0.5rem;
+        }
+
+        .card-content li::before {
+            content: '→';
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        /* Enhanced Technology Stack */
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease-out both;
+        }
+        
+        .tech-item:nth-child(1) { animation-delay: 0.1s; }
+        .tech-item:nth-child(2) { animation-delay: 0.2s; }
+        .tech-item:nth-child(3) { animation-delay: 0.3s; }
+        .tech-item:nth-child(4) { animation-delay: 0.4s; }
+        .tech-item:nth-child(5) { animation-delay: 0.5s; }
+        .tech-item:nth-child(6) { animation-delay: 0.6s; }
+        
+        .tech-item:hover {
+            transform: translateY(-5px);
+            border-color: rgba(102, 126, 234, 0.3);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tech-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover .tech-icon {
+            transform: scale(1.1);
+        }
+        
+        .tech-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tech-description {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+        }
+        
+        /* Enhanced Key Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .feature-item:nth-child(1) { animation-delay: 0.1s; }
+        .feature-item:nth-child(2) { animation-delay: 0.2s; }
+        .feature-item:nth-child(3) { animation-delay: 0.3s; }
+        .feature-item:nth-child(4) { animation-delay: 0.4s; }
+        .feature-item:nth-child(5) { animation-delay: 0.5s; }
+        .feature-item:nth-child(6) { animation-delay: 0.6s; }
+
+        .feature-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .feature-item:hover::before {
+            opacity: 1;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            border-color: rgba(102, 126, 234, 0.3);
+        }
+
+        .feature-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-icon::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .feature-item:hover .feature-icon::before {
+            opacity: 1;
+        }
+
+        .feature-icon i {
+            font-size: 2.5rem;
+            color: white;
+            transition: all 0.4s ease;
+            z-index: 1;
+        }
+
+        .feature-item:hover .feature-icon {
+            transform: rotate(5deg) scale(1.1);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .feature-item:hover .feature-icon i {
+            transform: scale(1.1);
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .feature-description {
+            color: #b0b0b0;
+            line-height: 1.6;
+        }
+
+        /* Enhanced Development Process */
+        .development-process {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .process-step {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .process-step:nth-child(1) { animation-delay: 0.1s; }
+        .process-step:nth-child(2) { animation-delay: 0.2s; }
+        .process-step:nth-child(3) { animation-delay: 0.3s; }
+        .process-step:nth-child(4) { animation-delay: 0.4s; }
+        .process-step:nth-child(5) { animation-delay: 0.5s; }
+        .process-step:nth-child(6) { animation-delay: 0.6s; }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border-radius: 16px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .process-step:hover::before {
+            opacity: 1;
+        }
+
+        .process-step:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            border-color: rgba(102, 126, 234, 0.3);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ffffff;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-description {
+            color: #b0b0b0;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Enhanced Project Gallery */
+        .project-gallery {
+            margin-top: 3rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.3s; }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 1;
+        }
+
+        .gallery-item:hover::before {
+            opacity: 1;
+        }
+
+        /* Results & Impact Section - Simplified like Technology Stack */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .result-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease-out both;
+        }
+
+        .result-item:nth-child(1) { animation-delay: 0.1s; }
+        .result-item:nth-child(2) { animation-delay: 0.2s; }
+        .result-item:nth-child(3) { animation-delay: 0.3s; }
+        .result-item:nth-child(4) { animation-delay: 0.4s; }
+
+        .result-item:hover {
+            transform: translateY(-5px);
+            border-color: rgba(102, 126, 234, 0.3);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .result-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .result-item:hover .result-icon {
+            transform: scale(1.1);
+        }
+
+        .result-number {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-label {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+        }
+
+        /* Enhanced Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInFromTop {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes blink {
+            0%, 50%, 100% {
+                opacity: 1;
+            }
+            25%, 75% {
+                opacity: 0.5;
+            }
+        }
+        
+        /* Scroll-triggered animations */
+        .fade-in-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-main-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-description {
+                font-size: 1rem;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .showcase-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .showcase-text h2 {
+                font-size: 2rem;
+            }
+            
+            .problem-solution-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .problem-card, .solution-card {
+                padding: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .results-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+            
+            .tech-stack {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            
+            .results-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+            
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-image {
+                height: 250px;
+            }
+            
+            .development-process {
+                padding: 2rem;
+            }
+
+            .feature-item {
+                padding: 1.5rem;
+            }
+
+            .process-step {
+                padding: 1.5rem;
+            }
+
+            .result-item {
+                padding: 1.5rem;
+            }
+
+            .feature-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .feature-icon i {
+                font-size: 2rem;
+            }
+
+            .result-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .result-icon i {
+                font-size: 1.5rem;
+            }
+
+            .result-number {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-description {
+                font-size: 0.9rem;
+            }
+            
+            .hero-badge {
+                padding: 0.75rem 1.5rem;
+            }
+            
+            .badge-text {
+                font-size: 0.8rem;
+            }
+            
+            .showcase-text h2 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .project-image {
+                height: 200px;
+            }
+            
+            .feature-icon {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .feature-icon i {
+                font-size: 1.5rem;
+            }
+            
+            .development-process {
+                padding: 1.5rem;
+            }
+
+            .card-title {
+                font-size: 1.5rem;
+            }
+
+            .feature-title {
+                font-size: 1.2rem;
+            }
+
+            .step-title {
+                font-size: 1.2rem;
+            }
+
+            .result-number {
+                font-size: 1.8rem;
+            }
+
+            .result-label {
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+    <script>
+        // Scroll-triggered animations
+        function handleScrollAnimations() {
+            const elements = document.querySelectorAll('.fade-in-on-scroll');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        // Add fade-in-on-scroll class to elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.content-section, .project-showcase, .project-gallery');
+            sections.forEach(section => {
+                section.classList.add('fade-in-on-scroll');
+            });
+
+            // Initial check
+            handleScrollAnimations();
+            
+            // Listen for scroll events
+            window.addEventListener('scroll', handleScrollAnimations);
+        });
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <i class="fas fa-code"></i>
+                    <span>CodeFusion</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Enhanced Background with Particles -->
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-palette"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <!-- Enhanced Professional Badge -->
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="badge-text">Enterprise Solutions & Analytics</span>
+                        </div>
+                        
+                        <!-- Enhanced Title with Typing Effect -->
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">Featured Project</span>
+                                <br>
+                                <span class="title-highlight typing-text">Enterprise Dashboard</span>
+                            </span>
+                        </h1>
+                        
+                        <!-- Enhanced Description -->
+                        <p class="hero-description">
+                            A comprehensive analytics and management platform designed for enterprise businesses. 
+                            Built with modern technologies to provide real-time insights and powerful data visualization.
+                        </p>
+                        
+                        <!-- Enhanced Stats with Icons -->
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="4">
+                                <div class="stat-icon">
+                                    <i class="fas fa-calendar"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Months Duration</div>
+                            </div>
+                            <div class="stat-item" data-target="6">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Team Members</div>
+                            </div>
+                            <div class="stat-item" data-target="15">
+                                <div class="stat-icon">
+                                    <i class="fas fa-cog"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Technologies Used</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced Right Side -->
+                    <div class="hero-right">
+                        <!-- Enhanced Service Preview Cards -->
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Analytics</h4>
+                                <p>Real-time Insights</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-building"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Enterprise</h4>
+                                <p>Scalable Platform</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-database"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Data-Driven</h4>
+                                <p>Advanced Reporting</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Image -->
+    <section class="project-showcase">
+        <div class="container">
+            <div class="showcase-content">
+                <div class="showcase-text">
+                    <h2>Project Showcase</h2>
+                    <p>Explore the key features and design elements of our enterprise dashboard platform</p>
+                </div>
+                <div class="project-image-container">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Enterprise Dashboard">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <!-- Problem & Solution -->
+            <div class="content-section fade-in-on-scroll">
+                <h2 class="section-title fade-in-on-scroll">Project Overview</h2>
+                <div class="problem-solution-grid">
+                    <div class="problem-card">
+                        <h3 class="card-title">The Challenge</h3>
+                        <div class="card-content">
+                            <p>Our client, a large enterprise corporation, needed a comprehensive analytics and management platform that could consolidate data from multiple departments, provide real-time insights, and enable data-driven decision making. The existing fragmented systems were inefficient and lacked proper integration.</p>
+                            <br>
+                            <p><strong>Key Challenges:</strong></p>
+                            <ul>
+                                <li>Disparate data sources across departments</li>
+                                <li>No real-time analytics capabilities</li>
+                                <li>Poor data visualization</li>
+                                <li>Limited reporting functionality</li>
+                                <li>Scalability issues</li>
+                                <li>Security and compliance concerns</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <h3 class="card-title">Our Solution</h3>
+                        <div class="card-content">
+                            <p>We developed a comprehensive enterprise dashboard using Vue.js for the frontend and Python for the backend. The solution includes real-time data integration, advanced analytics, customizable dashboards, and robust reporting capabilities designed for enterprise-scale operations.</p>
+                            <br>
+                            <p><strong>Key Features:</strong></p>
+                            <ul>
+                                <li>Real-time data integration</li>
+                                <li>Advanced analytics and reporting</li>
+                                <li>Customizable dashboards</li>
+                                <li>Multi-department data consolidation</li>
+                                <li>Role-based access control</li>
+                                <li>Enterprise-grade security</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Stack -->
+            <div class="content-section fade-in-on-scroll">
+                <h2 class="section-title fade-in-on-scroll">Technology Stack</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fab fa-vuejs"></i>
+                        </div>
+                        <div class="tech-name">Vue.js</div>
+                        <div class="tech-description">Progressive JavaScript framework for building user interfaces</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="tech-name">Python</div>
+                        <div class="tech-description">Backend programming language for data processing</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="tech-name">PostgreSQL</div>
+                        <div class="tech-description">Relational database for enterprise data management</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="tech-name">Chart.js</div>
+                        <div class="tech-description">Data visualization and analytics library</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fab fa-docker"></i>
+                        </div>
+                        <div class="tech-name">Docker</div>
+                        <div class="tech-description">Containerization for scalable deployment</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="tech-name">AWS</div>
+                        <div class="tech-description">Cloud infrastructure and hosting</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Features -->
+            <div class="content-section fade-in-on-scroll">
+                <h2 class="section-title fade-in-on-scroll">Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Real-time Analytics</h3>
+                        <p>Live data visualization with interactive charts, graphs, and performance metrics.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Data Integration</h3>
+                        <p>Seamless integration with multiple data sources and real-time data synchronization.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3>Role-based Access</h3>
+                        <p>Advanced user management with customizable permissions and security controls.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Custom Reports</h3>
+                        <p>Automated report generation with scheduling and export capabilities.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Responsive Design</h3>
+                        <p>Cross-platform compatibility with mobile and desktop optimization.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Enterprise Security</h3>
+                        <p>Advanced security features with encryption and compliance standards.</p>
+                    </div>
+                </div>
+            </div>
+
+                    <!-- Development Process -->
+        <div class="content-section fade-in-on-scroll">
+            <h2 class="section-title fade-in-on-scroll">Development Process</h2>
+                <p>Our development process follows industry best practices to ensure quality, efficiency, and successful project delivery.</p>
+                
+                <div class="development-process">
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <h3 class="step-title">Discovery & Planning</h3>
+                            <p class="step-description">Conducted thorough analysis of business requirements, user needs, and technical specifications. Created detailed project roadmap and architecture design.</p>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <h3 class="step-title">UI/UX Design</h3>
+                            <p class="step-description">Designed intuitive user interfaces with focus on conversion optimization. Created wireframes, prototypes, and user journey maps.</p>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <h3 class="step-title">Frontend Development</h3>
+                            <p class="step-description">Built responsive React components with modern state management, optimized for performance and accessibility.</p>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <h3 class="step-title">Backend Development</h3>
+                            <p class="step-description">Developed RESTful APIs with Node.js, implemented authentication, payment processing, and database optimization.</p>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">5</div>
+                            <h3 class="step-title">Testing & QA</h3>
+                            <p class="step-description">Comprehensive testing including unit tests, integration tests, security testing, and user acceptance testing.</p>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">6</div>
+                            <h3 class="step-title">Deployment & Launch</h3>
+                            <p class="step-description">Deployed to AWS with CI/CD pipeline, performance monitoring, and ongoing support and maintenance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                    <!-- Project Gallery -->
+        <div class="content-section fade-in-on-scroll">
+            <h2 class="section-title fade-in-on-scroll">Project Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Homepage">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Product Page">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Shopping Cart">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Admin Dashboard">
+                    </div>
+                </div>
+            </div>
+
+                    <!-- Results & Impact -->
+        <div class="content-section fade-in-on-scroll">
+            <h2 class="section-title fade-in-on-scroll">Results & Impact</h2>
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="result-number">40%</div>
+                        <div class="result-label">Improved Efficiency</div>
+                    </div>
+                    
+                    <div class="result-item">
+                        <div class="result-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="result-number">60%</div>
+                        <div class="result-label">Time Savings</div>
+                    </div>
+                    
+                    <div class="result-item">
+                        <div class="result-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="result-number">75%</div>
+                        <div class="result-label">Better Visibility</div>
+                    </div>
+                    
+                    <div class="result-item">
+                        <div class="result-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="result-number">50%</div>
+                        <div class="result-label">User Adoption</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section fade-in-on-scroll" id="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in-on-scroll">
+                <h2 class="fade-in-on-scroll">Ready to Start Your Project?</h2>
+                <p>Let's discuss how we can build your enterprise dashboard with our expertise in analytics and data-driven solutions.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    Start Your Project
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#tech">Tech & Development</a></li>
+                        <li><a href="services.html#design">Design & Creativity</a></li>
+                        <li><a href="services.html#content">Writing & Content</a></li>
+                        <li><a href="services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+447873740006</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

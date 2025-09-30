@@ -1,0 +1,968 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Project Management Services | CodeFusion Studio</title>
+    <meta name="description" content="Professional project management to ensure your digital projects are delivered on time and within budget. Agile methodologies and transparent communication.">
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="project management, agile project management, digital project management, project coordination">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/services/project-management.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Project Management Services">
+    <meta property="og:description" content="Professional project management to ensure your digital projects are delivered on time and within budget. Agile methodologies and transparent communication.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/services/project-management.html">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.jpg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Project Management Services">
+    <meta name="twitter:description" content="Professional project management to ensure your digital projects are delivered on time and within budget. Agile methodologies and transparent communication.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.jpg">
+    
+    <!-- Fonts -->
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="../css/style.min.css" as="style">
+    <link rel="preload" href="../js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.min.css">
+    
+    <style>
+        /* Enhanced Animations */
+        .floating-text {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        .floating-text:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-text:nth-child(2) { top: 40%; right: 15%; animation-delay: 1s; }
+        .floating-text:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 2s; }
+        .floating-text:nth-child(4) { top: 60%; left: 5%; animation-delay: 3s; }
+        .floating-text:nth-child(5) { bottom: 20%; right: 10%; animation-delay: 4s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+            50% { transform: translateY(-20px) rotate(5deg); opacity: 0.3; }
+        }
+        
+        .creative-definition {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .creative-definition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="8" fill="rgba(255,255,255,0.1)">PM</text></svg>') repeat;
+            opacity: 0.1;
+        }
+        
+        .definition-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .definition-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .definition-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .definition-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .definition-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .definition-feature i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #4ecdc4;
+        }
+        
+        .definition-feature h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+        
+        .definition-feature p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+        
+        .enhanced-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .enhanced-stat {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .enhanced-stat:hover {
+            transform: translateY(-5px);
+        }
+        
+        .enhanced-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #4ecdc4;
+            margin-bottom: 0.5rem;
+        }
+        
+        .enhanced-stat-label {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .tech-item {
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: translateY(-5px);
+            filter: brightness(1.2);
+        }
+        
+        .tech-item img {
+            transition: transform 0.3s ease;
+        }
+        
+        .tech-item:hover img {
+            transform: scale(1.1);
+        }
+            /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-main-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .service-preview {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition {
+                padding: 2rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.8rem;
+            }
+            .overview-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .key-benefits ul {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .cta-section {
+                padding: 4rem 0;
+            }
+            .cta-content h2 {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            .cta-content p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            .cta-primary,
+            .cta-secondary {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-description {
+                font-size: 0.95rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.5rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .cta-content h2 {
+                font-size: 1.75rem;
+            }
+            .cta-content p {
+                font-size: 0.95rem;
+            }
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../services.html" class="nav-link active">Services</a>
+                <a href="../portfolio.html" class="nav-link">Portfolio</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-users"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="badge-text">Professional Project Management</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">PROJECT</span>
+                                <br>
+                                <span class="title-highlight typing-text">Management</span>
+                            </span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            Professional project management services that ensure successful project delivery. Our expert project managers provide comprehensive planning, coordination, and oversight to keep your projects on track, within budget, and delivered on time.
+                        </p>
+                        
+                        <div class="hero-cta">
+                            <a href="#service-overview" class="cta-primary">
+                                <span class="cta-text">Explore Service</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="../contact.html" class="cta-secondary">
+                                <span class="cta-text">Get Quote</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="150">
+                                <div class="stat-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Projects Managed</div>
+                            </div>
+                            <div class="stat-item" data-target="95">
+                                <div class="stat-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Success Rate %</div>
+                            </div>
+                            <div class="stat-item" data-target="24">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Hour Support</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-right">
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Project Planning</h4>
+                                <p>Strategic Project Planning</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-users"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Team Coordination</h4>
+                                <p>Effective Team Management</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Progress Tracking</h4>
+                                <p>Real-time Monitoring</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Text Elements -->
+        <div class="floating-text">Project</div>
+        <div class="floating-text">Management</div>
+        <div class="floating-text">Planning</div>
+        <div class="floating-text">Success</div>
+        <div class="floating-text">Delivery</div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview" id="service-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">What is Project Management?</h2>
+                <p class="section-subtitle">Strategic planning and execution for successful project delivery</p>
+            </div>
+            
+            <div class="creative-definition scroll-reveal">
+                <div class="definition-content">
+                    <h2 class="definition-title">The Art of Project Success</h2>
+                    <p class="definition-text">
+                        Project management is the systematic approach to planning, organizing, and managing resources to bring about the successful completion of specific project goals and objectives. It involves coordinating people, processes, and technology to ensure projects are delivered on time, within budget, and to the required quality standards. Effective project management includes risk management, stakeholder communication, and continuous monitoring to adapt to changing circumstances.
+                    </p>
+                    
+                    <div class="definition-features">
+                        <div class="definition-feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Project Planning</h4>
+                            <p>Comprehensive project planning including scope definition, timeline creation, and resource allocation.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-users"></i>
+                            <h4>Team Coordination</h4>
+                            <p>Effective team management, communication, and coordination to ensure smooth project execution.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-chart-bar"></i>
+                            <h4>Progress Tracking</h4>
+                            <p>Real-time monitoring and tracking of project progress, milestones, and deliverables.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Risk Management</h4>
+                            <p>Proactive identification and management of project risks to ensure successful delivery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-content scroll-reveal">
+                <h2>Professional Project Management Services</h2>
+                <p>In today's complex business environment, successful project delivery requires more than just good intentions. It demands systematic planning, effective coordination, and continuous oversight to ensure projects meet their objectives while staying within constraints. Our project management services provide the expertise and structure needed to navigate the challenges of modern project delivery.</p>
+                
+                <p>We understand that every project is unique, with its own set of requirements, constraints, and stakeholders. Our project managers bring years of experience across various industries and project types, allowing them to adapt proven methodologies to your specific needs while maintaining flexibility to accommodate changing requirements.</p>
+                
+                <p>From initial planning and team coordination to risk management and final delivery, our project management services ensure your projects are completed successfully, on time, and within budget, while maintaining the highest quality standards.</p>
+                
+                <div class="enhanced-stats">
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">150+</div>
+                        <div class="enhanced-stat-label">Projects Managed</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">95%</div>
+                        <div class="enhanced-stat-label">Success Rate</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">24/7</div>
+                        <div class="enhanced-stat-label">Support Available</div>
+                    </div>
+                </div>
+                
+                <div class="key-benefits">
+                    <h3>Why Choose Our Project Management Services:</h3>
+                    <ul>
+                        <li><strong>Expert Project Managers:</strong> Certified professionals with extensive experience in various project types</li>
+                        <li><strong>Proven Methodologies:</strong> Industry-standard project management frameworks and best practices</li>
+                        <li><strong>Comprehensive Planning:</strong> Detailed project planning including scope, timeline, and resource allocation</li>
+                        <li><strong>Effective Communication:</strong> Clear and regular communication with all stakeholders</li>
+                        <li><strong>Risk Management:</strong> Proactive identification and mitigation of project risks</li>
+                        <li><strong>Quality Assurance:</strong> Continuous monitoring to ensure project quality standards</li>
+                        <li><strong>Flexible Approach:</strong> Adaptable methodologies to suit your project needs</li>
+                        <li><strong>Technology Integration:</strong> Modern project management tools and platforms</li>
+                        <li><strong>Stakeholder Management:</strong> Effective coordination with all project stakeholders</li>
+                        <li><strong>Continuous Improvement:</strong> Lessons learned and process optimization for future projects</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Options -->
+    <section class="service-options" id="service-options">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Project Management Services</h2>
+                <p class="section-subtitle">Comprehensive project management solutions for your business needs</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="option-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Project Planning</h3>
+                    <p>Comprehensive project planning and strategy</p>
+                    <ul>
+                        <li>Scope Definition & Planning</li>
+                        <li>Timeline & Milestone Creation</li>
+                        <li>Resource Allocation</li>
+                        <li>Budget Planning</li>
+                        <li>Risk Assessment</li>
+                        <li>Stakeholder Analysis</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="option-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Coordination</h3>
+                    <p>Effective team management and communication</p>
+                    <ul>
+                        <li>Team Building & Management</li>
+                        <li>Communication Planning</li>
+                        <li>Role & Responsibility Definition</li>
+                        <li>Conflict Resolution</li>
+                        <li>Performance Monitoring</li>
+                        <li>Team Development</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="option-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Real-time monitoring and reporting</p>
+                    <ul>
+                        <li>Progress Monitoring</li>
+                        <li>Milestone Tracking</li>
+                        <li>Performance Metrics</li>
+                        <li>Status Reporting</li>
+                        <li>Issue Tracking</li>
+                        <li>Change Management</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="option-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Risk Management</h3>
+                    <p>Proactive risk identification and mitigation</p>
+                    <ul>
+                        <li>Risk Identification</li>
+                        <li>Risk Assessment & Analysis</li>
+                        <li>Mitigation Strategies</li>
+                        <li>Contingency Planning</li>
+                        <li>Risk Monitoring</li>
+                        <li>Crisis Management</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.5s;">
+                    <div class="option-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Stakeholder Communication</h3>
+                    <p>Effective stakeholder engagement and communication</p>
+                    <ul>
+                        <li>Stakeholder Mapping</li>
+                        <li>Communication Planning</li>
+                        <li>Regular Reporting</li>
+                        <li>Stakeholder Meetings</li>
+                        <li>Feedback Management</li>
+                        <li>Expectation Management</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.6s;">
+                    <div class="option-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Process Optimization</h3>
+                    <p>Continuous improvement and process optimization</p>
+                    <ul>
+                        <li>Process Analysis</li>
+                        <li>Workflow Optimization</li>
+                        <li>Best Practices Implementation</li>
+                        <li>Lessons Learned</li>
+                        <li>Process Documentation</li>
+                        <li>Continuous Improvement</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.7s;">
+                    <div class="option-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tool Implementation</h3>
+                    <p>Project management tool setup and training</p>
+                    <ul>
+                        <li>Tool Selection & Setup</li>
+                        <li>Team Training</li>
+                        <li>Workflow Configuration</li>
+                        <li>Integration Management</li>
+                        <li>Customization</li>
+                        <li>Ongoing Support</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.8s;">
+                    <div class="option-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Team Training</h3>
+                    <p>Project management training and development</p>
+                    <ul>
+                        <li>Methodology Training</li>
+                        <li>Tool Training</li>
+                        <li>Best Practices Workshops</li>
+                        <li>Certification Programs</li>
+                        <li>Mentoring & Coaching</li>
+                        <li>Knowledge Transfer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process -->
+    <section class="our-process" id="our-process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Our Project Management Process</h2>
+                <p class="section-subtitle">A systematic approach to successful project delivery</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Project Initiation</h3>
+                        <p>We begin by understanding your project requirements, objectives, and constraints to establish a solid foundation for project success.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Planning & Strategy</h3>
+                        <p>Creating comprehensive project plans including scope definition, timeline, resource allocation, and risk assessment.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Execution & Monitoring</h3>
+                        <p>Implementing the project plan with continuous monitoring, progress tracking, and stakeholder communication.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Quality Control</h3>
+                        <p>Ensuring project deliverables meet quality standards through regular reviews and quality assurance processes.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.5s;">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Project Closure</h3>
+                        <p>Finalizing project deliverables, conducting lessons learned sessions, and ensuring successful project handover.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="tools-technologies" id="tools-technologies">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">Professional tools for exceptional project management</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category scroll-reveal">
+                    <h3>Project Management Tools</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-tasks" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Asana</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-trello" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Trello</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-jira" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Jira</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-monday" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Monday.com</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-clickup" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>ClickUp</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Communication Tools</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-slack" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Slack</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-microsoft" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Microsoft Teams</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-video" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Zoom</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Google Meet</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-comments" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Discord</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Documentation Tools</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-book" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Notion</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-book" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Confluence</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Google Docs</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-microsoft" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Microsoft Word</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-dropbox" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Dropbox</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Analytics & Reporting</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Tableau</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-power-bi" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Google Analytics</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-bar" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-dashboard" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Custom Dashboards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Manage Your Projects Successfully?</h2>
+                <p>Let our expert project managers ensure your projects are delivered on time, within budget, and to the highest quality standards.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                        Get Started Today
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="../services.html" class="cta-secondary">
+                        View All Services
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="../services.html#tech">Tech & Development</a></li>
+                        <li><a href="../services.html#design">Design & Creativity</a></li>
+                        <li><a href="../services.html#content">Writing & Content</a></li>
+                        <li><a href="../services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="../services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/script.min.js" defer></script>
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
+
+

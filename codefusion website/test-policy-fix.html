@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Content Fix Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #0f0f0f;
+            color: white;
+        }
+        
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #333;
+            border-radius: 8px;
+        }
+        
+        .policy-content {
+            padding: 2rem 0;
+            background: #0f0f0f;
+        }
+        
+        .policy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        
+        .policy-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .policy-card h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .policy-content-text {
+            color: #b0b0b0;
+            text-align: left;
+        }
+        
+        /* Test the fade-in override */
+        .fade-in-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* CRITICAL FIX: Override fade-in animations for policy content */
+        .policy-content,
+        .policy-card {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+            animation: none !important;
+        }
+        
+        .policy-content.fade-in-on-scroll,
+        .policy-card.fade-in-on-scroll {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        
+        @media (max-width: 768px) {
+            .policy-content,
+            .policy-card {
+                opacity: 1 !important;
+                transform: translateY(0) !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Policy Content Fix Test</h1>
+    
+    <div class="test-section">
+        <h2>Test Instructions:</h2>
+        <ol>
+            <li>Open this page on a mobile device or resize browser to mobile width</li>
+            <li>Check if the policy content below is visible</li>
+            <li>The content should be visible immediately, not hidden by fade-in animations</li>
+        </ol>
+    </div>
+    
+    <!-- Test Policy Content Section -->
+    <section class="policy-content fade-in-on-scroll" id="policy-content">
+        <div class="container">
+            <h2>Privacy Policy Content</h2>
+            <div class="policy-grid">
+                <!-- Test Card 1 -->
+                <div class="policy-card fade-in-on-scroll">
+                    <h3>Information We Collect</h3>
+                    <div class="policy-content-text">
+                        <h4>Personal Information</h4>
+                        <p>We collect information you provide directly to us, such as when you:</p>
+                        <ul>
+                            <li>Contact us through our website forms</li>
+                            <li>Request a quote or proposal</li>
+                            <li>Sign up for our newsletter</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Test Card 2 -->
+                <div class="policy-card fade-in-on-scroll">
+                    <h3>How We Use Your Information</h3>
+                    <div class="policy-content-text">
+                        <p>We use the information we collect to:</p>
+                        <ul>
+                            <li>Provide and improve our services</li>
+                            <li>Communicate with you about projects</li>
+                            <li>Send you relevant updates and newsletters</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Test Card 3 -->
+                <div class="policy-card fade-in-on-scroll">
+                    <h3>Data Security</h3>
+                    <div class="policy-content-text">
+                        <p>We implement comprehensive security measures:</p>
+                        <ul>
+                            <li>256-bit SSL encryption</li>
+                            <li>Secure servers with regular updates</li>
+                            <li>Firewall protection</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="test-section">
+        <h2>Test Results:</h2>
+        <p>If you can see the policy content above (3 cards with information), the fix is working correctly.</p>
+        <p>If the content is invisible or hidden, there's still an issue with the fade-in override.</p>
+    </div>
+    
+    <script>
+        // Simulate the fade-in system
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add fade-in-on-scroll class to simulate the issue
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.add('fade-in-on-scroll');
+            });
+            
+            const cards = document.querySelectorAll('.policy-card');
+            cards.forEach(card => {
+                card.classList.add('fade-in-on-scroll');
+            });
+            
+            // Test if the CSS override is working
+            setTimeout(() => {
+                const policyContent = document.querySelector('.policy-content');
+                const policyCards = document.querySelectorAll('.policy-card');
+                
+                console.log('Policy content opacity:', getComputedStyle(policyContent).opacity);
+                console.log('Policy cards opacity:', getComputedStyle(policyCards[0]).opacity);
+                
+                if (getComputedStyle(policyContent).opacity === '1') {
+                    console.log('✅ CSS fix is working - content is visible');
+                } else {
+                    console.log('❌ CSS fix is not working - content is hidden');
+                }
+            }, 100);
+        });
+    </script>
+</body>
+</html>

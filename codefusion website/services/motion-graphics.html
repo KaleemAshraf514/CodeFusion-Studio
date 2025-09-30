@@ -1,0 +1,907 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Motion Graphics & Animation | CodeFusion Studio</title>
+    <meta name="description" content="Dynamic motion graphics and animation services for engaging visual content. Creative animations that enhance user experience and brand storytelling.">
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="motion graphics, animation, video animation, visual effects, motion design">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/services/motion-graphics.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Motion Graphics & Animation">
+    <meta property="og:description" content="Dynamic motion graphics and animation services for engaging visual content. Creative animations that enhance user experience and brand storytelling.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/services/motion-graphics.html">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.jpg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Motion Graphics & Animation">
+    <meta name="twitter:description" content="Dynamic motion graphics and animation services for engaging visual content. Creative animations that enhance user experience and brand storytelling.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.jpg">
+    
+    <!-- Fonts -->
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="../css/style.min.css" as="style">
+    <link rel="preload" href="../js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.min.css">
+    
+    <style>
+        /* Enhanced Animations */
+        .floating-text {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        .floating-text:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-text:nth-child(2) { top: 40%; right: 15%; animation-delay: 1s; }
+        .floating-text:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 2s; }
+        .floating-text:nth-child(4) { top: 60%; left: 5%; animation-delay: 3s; }
+        .floating-text:nth-child(5) { bottom: 20%; right: 10%; animation-delay: 4s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+            50% { transform: translateY(-20px) rotate(5deg); opacity: 0.3; }
+        }
+        
+        .creative-definition {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .creative-definition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="8" fill="rgba(255,255,255,0.1)">MOTION</text></svg>') repeat;
+            opacity: 0.1;
+        }
+        
+        .definition-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .definition-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .definition-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .definition-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .definition-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .definition-feature i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #4ecdc4;
+        }
+        
+        .definition-feature h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+        
+        .definition-feature p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+        
+        .enhanced-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .enhanced-stat {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .enhanced-stat:hover {
+            transform: translateY(-5px);
+        }
+        
+        .enhanced-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #4ecdc4;
+            margin-bottom: 0.5rem;
+        }
+        
+        .enhanced-stat-label {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+            /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-main-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .service-preview {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition {
+                padding: 2rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.8rem;
+            }
+            .overview-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .key-benefits ul {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .cta-section {
+                padding: 4rem 0;
+            }
+            .cta-content h2 {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            .cta-content p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            .cta-primary,
+            .cta-secondary {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-description {
+                font-size: 0.95rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.5rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .cta-content h2 {
+                font-size: 1.75rem;
+            }
+            .cta-content p {
+                font-size: 0.95rem;
+            }
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../services.html" class="nav-link active">Services</a>
+                <a href="../portfolio.html" class="nav-link">Portfolio</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-play"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-video"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <div class="hero-badge">
+                            <i class="fas fa-play"></i>
+                            <span class="badge-text">Professional Motion Graphics</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">Motion</span>
+                                <br>
+                                <span class="title-highlight typing-text">Graphics</span>
+                            </span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            Bringing your ideas to life with professional motion graphics services. Our expert motion designers create engaging animations, video content, and visual effects that captivate your audience and tell your story.
+                        </p>
+                        
+                        <div class="hero-cta">
+                            <a href="#service-overview" class="cta-primary">
+                                <span class="cta-text">Explore Service</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="../contact.html" class="cta-secondary">
+                                <span class="cta-text">Get Quote</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="200">
+                                <div class="stat-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Animations Created</div>
+                            </div>
+                            <div class="stat-item" data-target="95">
+                                <div class="stat-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Engagement Rate %</div>
+                            </div>
+                            <div class="stat-item" data-target="24">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Hour Support</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-right">
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-play"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>2D Animation</h4>
+                                <p>Engaging 2D Animations</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-cube"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>3D Animation</h4>
+                                <p>Stunning 3D Visuals</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-magic"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Visual Effects</h4>
+                                <p>Dynamic VFX</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Text Elements -->
+        <div class="floating-text">Motion</div>
+        <div class="floating-text">Graphics</div>
+        <div class="floating-text">Animation</div>
+        <div class="floating-text">Video</div>
+        <div class="floating-text">Effects</div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview" id="service-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">What is Motion Graphics?</h2>
+                <p class="section-subtitle">Creating dynamic visual content that engages and entertains</p>
+            </div>
+            
+            <div class="creative-definition scroll-reveal">
+                <div class="definition-content">
+                    <h2 class="definition-title">The Art of Moving Visuals</h2>
+                    <p class="definition-text">
+                        Motion graphics is the art of creating animated visual content that combines graphic design, animation, and video production to tell stories and convey messages in a dynamic way. It involves bringing static graphics to life through movement, timing, and visual effects to create engaging content that captures attention and communicates complex ideas effectively. Motion graphics are used in advertising, entertainment, education, and digital media to create compelling visual experiences.
+                    </p>
+                    
+                    <div class="definition-features">
+                        <div class="definition-feature">
+                            <i class="fas fa-play"></i>
+                            <h4>2D Animation</h4>
+                            <p>Creating engaging two-dimensional animations and motion graphics for various applications.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-cube"></i>
+                            <h4>3D Animation</h4>
+                            <p>Developing stunning three-dimensional animations and visual effects for immersive experiences.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-magic"></i>
+                            <h4>Visual Effects</h4>
+                            <p>Adding dynamic visual effects and enhancements to create compelling motion content.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-film"></i>
+                            <h4>Video Production</h4>
+                            <p>Integrating motion graphics with video content for comprehensive multimedia solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-content scroll-reveal">
+                <h2>Professional Motion Graphics Services</h2>
+                <p>In today's digital landscape, motion graphics have become an essential tool for capturing attention and communicating messages effectively. With the average attention span decreasing and visual content consumption increasing, motion graphics offer a powerful way to engage audiences and convey complex information in an easily digestible format.</p>
+                
+                <p>We understand that effective motion graphics require more than just technical skills. It demands creativity, storytelling ability, and a deep understanding of visual communication principles. Our motion graphics experts combine artistic vision with technical expertise to create animations that not only look stunning but also serve your business objectives.</p>
+                
+                <p>From explainer videos and promotional animations to visual effects and interactive content, our motion graphics services help you create compelling visual experiences that engage your audience and drive results.</p>
+                
+                <div class="enhanced-stats">
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">200+</div>
+                        <div class="enhanced-stat-label">Animations Created</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">95%</div>
+                        <div class="enhanced-stat-label">Engagement Rate</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">48hr</div>
+                        <div class="enhanced-stat-label">Response Time</div>
+                    </div>
+                </div>
+                
+                <div class="key-benefits">
+                    <h3>Why Choose Our Motion Graphics Services:</h3>
+                    <ul>
+                        <li><strong>Creative Excellence:</strong> Unique and innovative motion graphics that stand out from the competition</li>
+                        <li><strong>Technical Expertise:</strong> Advanced animation techniques and visual effects capabilities</li>
+                        <li><strong>Storytelling Focus:</strong> Animations that effectively communicate your message and tell your story</li>
+                        <li><strong>Multi-Format Delivery:</strong> Content optimized for various platforms and devices</li>
+                        <li><strong>Engagement Driven:</strong> Motion graphics designed to capture and maintain audience attention</li>
+                        <li><strong>Brand Consistency:</strong> Animations that align with your brand identity and messaging</li>
+                        <li><strong>Professional Quality:</strong> High-quality animations that reflect your brand's professionalism</li>
+                        <li><strong>Custom Solutions:</strong> Tailored motion graphics that meet your specific needs and objectives</li>
+                        <li><strong>Collaborative Process:</strong> Working closely with you to ensure your vision is realized</li>
+                        <li><strong>Ongoing Support:</strong> Continuous support and updates for your motion graphics content</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Options -->
+    <section class="service-options" id="service-options">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Service Options</h2>
+                <p class="section-subtitle">Comprehensive motion graphics solutions</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h3>2D Animation</h3>
+                    <p>Engaging two-dimensional animations and motion graphics for various applications.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>3D Animation</h3>
+                    <p>Stunning three-dimensional animations and visual effects for immersive experiences.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Visual Effects</h3>
+                    <p>Dynamic visual effects and enhancements to create compelling motion content.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Video Production</h3>
+                    <p>Integrating motion graphics with video content for comprehensive multimedia solutions.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Explainer Videos</h3>
+                    <p>Animated explainer videos that simplify complex concepts and engage your audience.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Promotional Content</h3>
+                    <p>Eye-catching promotional animations and advertising content for marketing campaigns.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Optimized motion graphics for social media platforms and digital marketing.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <h3>Ongoing Support</h3>
+                    <p>Continuous motion graphics support and content updates for your projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Motion Graphics Process -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Our Motion Graphics Process</h2>
+                <p class="section-subtitle">A systematic approach to creating engaging motion content</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Concept & Planning</h3>
+                        <p>We begin by understanding your objectives, target audience, and message to develop a creative concept and storyboard that will guide the animation production process.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Design & Assets</h3>
+                        <p>Creating the visual elements, characters, backgrounds, and design assets that will be used in the animation, ensuring they align with your brand identity.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Animation Production</h3>
+                        <p>Bringing the designs to life through animation, including keyframe animation, motion effects, and visual enhancements to create engaging motion content.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Audio & Effects</h3>
+                        <p>Adding sound effects, music, voiceovers, and final visual effects to enhance the animation and create a complete multimedia experience.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Review & Delivery</h3>
+                        <p>Final review, revisions, and delivery of the completed motion graphics in various formats optimized for different platforms and uses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="tools-technologies" id="tools-technologies">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">Professional tools for exceptional motion graphics</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category scroll-reveal">
+                    <h3>Animation Software</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-play" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Adobe After Effects</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cube" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Cinema 4D</span>
+                        </div>
+                        <div class="tech-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="font-size: 2rem; width: 2.5rem; height: 2.5rem;">
+                                <path fill="#F5792A" d="M110.5 91.6c-6.7-5.6-16.6-4.7-22.2 2-5.6 6.7-4.7 16.6 2 22.2l86.7 71.5H93.4c-8.8 0-15.9 7.1-15.9 15.9 0 8.8 7.1 15.9 15.9 15.9h123.2l65.6 54.2c-10.9-2.7-22.3-4.2-34.1-4.2-74.6 0-135 55.9-135 124.8s60.5 124.8 135 124.8 135-55.9 135-124.8c0-35.9-15.4-68.4-40.3-91.9L110.5 91.6z"/>
+                                <path fill="#F5792A" d="M311.6 190.6l-70.7-58.4 74.2-61.3c6.7-5.6 7.6-15.5 2-22.2-5.6-6.7-15.5-7.6-22.2-2L187.5 142.8l111.2 91.9c5.9 4.9 14.5 5.3 20.7 1s8.5-12.7 5.1-19.3c-3.3-6.6-11.5-9.4-18.1-5.8l5.2-20z"/>
+                                <circle fill="#F5792A" cx="307.5" cy="353.8" r="124.8"/>
+                                <circle fill="#FFFFFF" cx="307.5" cy="353.8" r="88.4"/>
+                                <circle fill="#1A72C4" cx="307.5" cy="353.8" r="55.1"/>
+                              </svg>
+                            <span>Blender</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cube" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Maya</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-play-circle" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Adobe Animate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Video Editing</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-video" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Adobe Premiere Pro</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-apple" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Final Cut Pro</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-video" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>DaVinci Resolve</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-pencil-ruler" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Adobe Photoshop</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-pencil-ruler" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Adobe Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Animation Techniques</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-key" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Keyframe Animation</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-magic" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Motion Graphics</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cube" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>3D Modeling</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-palette" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Character Animation</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-star" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Visual Effects</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>File Formats</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-file-video" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>MP4</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-file-video" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>MOV</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-file-video" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>AVI</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-file-video" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>GIF</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-file-video" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>WebM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Bring Your Ideas to Life?</h2>
+                <p>Let our expert motion graphics designers create engaging animations that captivate your audience and tell your story.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                        Start Your Project
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="../services.html" class="cta-secondary">
+                        View All Services
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="../services.html#tech">Tech & Development</a></li>
+                        <li><a href="../services.html#design">Design & Creativity</a></li>
+                        <li><a href="../services.html#content">Writing & Content</a></li>
+                        <li><a href="../services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="../services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="../js/script.min.js" defer></script>
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
+
+
+
+

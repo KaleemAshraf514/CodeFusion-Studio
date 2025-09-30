@@ -1,0 +1,931 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Google Ads Management | CodeFusion Studio</title>
+    <meta name="description" content="Expert Google Ads management to maximize your advertising ROI. Strategic PPC campaigns that drive targeted traffic and conversions.">
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="Google Ads, PPC management, paid advertising, Google Ads optimization, digital advertising">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/services/google-ads.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Google Ads Management">
+    <meta property="og:description" content="Expert Google Ads management to maximize your advertising ROI. Strategic PPC campaigns that drive targeted traffic and conversions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/services/google-ads.html">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.jpg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Google Ads Management">
+    <meta name="twitter:description" content="Expert Google Ads management to maximize your advertising ROI. Strategic PPC campaigns that drive targeted traffic and conversions.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.jpg">
+    
+    <!-- Fonts -->
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="../css/style.min.css" as="style">
+    <link rel="preload" href="../js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.min.css">
+    
+    <style>
+        /* Enhanced Animations */
+        .floating-text {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        .floating-text:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-text:nth-child(2) { top: 40%; right: 15%; animation-delay: 1s; }
+        .floating-text:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 2s; }
+        .floating-text:nth-child(4) { top: 60%; left: 5%; animation-delay: 3s; }
+        .floating-text:nth-child(5) { bottom: 20%; right: 10%; animation-delay: 4s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+            50% { transform: translateY(-20px) rotate(5deg); opacity: 0.3; }
+        }
+        
+        .creative-definition {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .creative-definition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="8" fill="rgba(255,255,255,0.1)">GOOGLE</text></svg>') repeat;
+            opacity: 0.1;
+        }
+        
+        .definition-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .definition-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .definition-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .definition-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .definition-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .definition-feature i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #4ecdc4;
+        }
+        
+        .definition-feature h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+        
+        .definition-feature p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+        
+        .enhanced-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .enhanced-stat {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .enhanced-stat:hover {
+            transform: translateY(-5px);
+        }
+        
+        .enhanced-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #4ecdc4;
+            margin-bottom: 0.5rem;
+        }
+        
+        .enhanced-stat-label {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+            /* Logo Display Fixes */
+        .tech-item svg {
+            display: block;
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 0.5rem auto;
+        }
+        
+        .tech-item img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-main-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .service-preview {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition {
+                padding: 2rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.8rem;
+            }
+            .overview-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .key-benefits ul {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .cta-section {
+                padding: 4rem 0;
+            }
+            .cta-content h2 {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            .cta-content p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            .cta-primary,
+            .cta-secondary {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-description {
+                font-size: 0.95rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.5rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .cta-content h2 {
+                font-size: 1.75rem;
+            }
+            .cta-content p {
+                font-size: 0.95rem;
+            }
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../services.html" class="nav-link active">Services</a>
+                <a href="../portfolio.html" class="nav-link">Portfolio</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fab fa-google"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="badge-text">Professional Google Ads</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">GOOGLE</span>
+                                <br>
+                                <span class="title-highlight typing-text">Ads</span>
+                            </span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            Driving targeted traffic and conversions with professional Google Ads management. Our expert PPC specialists create and optimize effective Google Ads campaigns that maximize your ROI and help you reach your ideal customers at the perfect moment.
+                        </p>
+                        
+                        <div class="hero-cta">
+                            <a href="#service-overview" class="cta-primary">
+                                <span class="cta-text">Explore Service</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="../contact.html" class="cta-secondary">
+                                <span class="cta-text">Get Quote</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="250">
+                                <div class="stat-icon">
+                                    <i class="fab fa-google"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Campaigns</div>
+                            </div>
+                            <div class="stat-item" data-target="95">
+                                <div class="stat-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">ROI %</div>
+                            </div>
+                            <div class="stat-item" data-target="24">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Hour Support</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-right">
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-search"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Search Ads</h4>
+                                <p>Targeted Search Campaigns</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-eye"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Display Ads</h4>
+                                <p>Visual Display Campaigns</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Shopping Ads</h4>
+                                <p>Product Shopping Campaigns</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Text Elements -->
+        <div class="floating-text">Google</div>
+        <div class="floating-text">Ads</div>
+        <div class="floating-text">PPC</div>
+        <div class="floating-text">Advertising</div>
+        <div class="floating-text">ROI</div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview" id="service-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">What is Google Ads?</h2>
+                <p class="section-subtitle">Targeted advertising that reaches your ideal customers</p>
+            </div>
+            
+            <div class="creative-definition scroll-reveal">
+                <div class="definition-content">
+                    <h2 class="definition-title">The Power of Pay-Per-Click Advertising</h2>
+                    <p class="definition-text">
+                        Google Ads is Google's online advertising platform that allows businesses to display ads to users who are actively searching for their products or services. It operates on a pay-per-click (PPC) model, meaning you only pay when someone clicks on your ad. Google Ads provides precise targeting options, real-time performance tracking, and the ability to reach potential customers at the exact moment they're looking for what you offer.
+                    </p>
+                    
+                    <div class="definition-features">
+                        <div class="definition-feature">
+                            <i class="fas fa-bullseye"></i>
+                            <h4>Precise Targeting</h4>
+                            <p>Reach your ideal customers with advanced targeting options including keywords, demographics, and interests.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Measurable Results</h4>
+                            <p>Track performance in real-time with detailed analytics and conversion tracking for data-driven optimization.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>Cost Control</h4>
+                            <p>Set your own budget and bid amounts to control costs while maximizing your advertising ROI.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-rocket"></i>
+                            <h4>Immediate Impact</h4>
+                            <p>Start driving traffic and generating leads immediately with instant ad visibility and results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-content scroll-reveal">
+                <h2>Professional Google Ads Services</h2>
+                <p>In today's competitive digital landscape, Google Ads has become essential for businesses looking to drive targeted traffic and generate quality leads. With over 3.5 billion searches performed on Google every day, Google Ads provides unparalleled access to potential customers who are actively looking for your products or services.</p>
+                
+                <p>We understand that successful Google Ads campaigns require strategic planning, continuous optimization, and deep understanding of your target audience. Our Google Ads experts work closely with you to develop comprehensive campaigns that not only drive traffic but also convert visitors into customers.</p>
+                
+                <p>From campaign setup and keyword research to ongoing optimization and performance analysis, our comprehensive Google Ads services ensure your advertising budget delivers maximum ROI and drives sustainable business growth.</p>
+                
+                <div class="enhanced-stats">
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">250+</div>
+                        <div class="enhanced-stat-label">Campaigns Managed</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">95%</div>
+                        <div class="enhanced-stat-label">Average ROI</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">48hr</div>
+                        <div class="enhanced-stat-label">Response Time</div>
+                    </div>
+                </div>
+                
+                <div class="key-benefits">
+                    <h3>Why Choose Our Google Ads Services:</h3>
+                    <ul>
+                        <li><strong>Expert Management:</strong> Certified Google Ads specialists with extensive PPC experience</li>
+                        <li><strong>Strategic Planning:</strong> Comprehensive campaign strategy based on your business goals and target audience</li>
+                        <li><strong>Keyword Research:</strong> In-depth keyword analysis to identify high-converting search terms</li>
+                        <li><strong>Continuous Optimization:</strong> Regular campaign monitoring and optimization for maximum performance</li>
+                        <li><strong>Quality Score Focus:</strong> Optimization strategies that improve ad quality and reduce costs</li>
+                        <li><strong>Conversion Tracking:</strong> Comprehensive tracking setup to measure campaign effectiveness</li>
+                        <li><strong>Budget Management:</strong> Efficient budget allocation to maximize ROI and minimize waste</li>
+                        <li><strong>Competitive Analysis:</strong> Regular monitoring of competitor strategies and market trends</li>
+                        <li><strong>Detailed Reporting:</strong> Comprehensive performance reports with actionable insights</li>
+                        <li><strong>Ongoing Support:</strong> Continuous campaign management and optimization support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Options -->
+    <section class="service-options" id="service-options">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Service Options</h2>
+                <p class="section-subtitle">Comprehensive Google Ads solutions</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Search Ads</h3>
+                    <p>Text-based ads that appear in Google search results when users search for relevant keywords.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Display Ads</h3>
+                    <p>Visual banner ads that appear on websites across the Google Display Network.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Shopping Ads</h3>
+                    <p>Product-focused ads that showcase your products with images, prices, and store information.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Ads</h3>
+                    <p>Video advertisements that appear on YouTube and across the Google Display Network.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Local Ads</h3>
+                    <p>Location-based ads that help drive foot traffic to your physical business locations.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>App Ads</h3>
+                    <p>Mobile app promotion campaigns to increase app downloads and user engagement.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Campaign Management</h3>
+                    <p>Complete campaign setup, optimization, and ongoing management services.</p>
+                </div>
+                
+                <div class="option-card scroll-reveal">
+                    <div class="option-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Performance Analysis</h3>
+                    <p>Comprehensive reporting and analysis to track campaign performance and ROI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Google Ads Process -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Our Google Ads Process</h2>
+                <p class="section-subtitle">A systematic approach to successful PPC campaigns</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Account Audit & Strategy</h3>
+                        <p>We begin by analyzing your current Google Ads account, business goals, and target audience. This includes conducting keyword research, competitor analysis, and developing a comprehensive campaign strategy.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Campaign Setup</h3>
+                        <p>Creating optimized campaigns with proper structure, relevant keywords, compelling ad copy, and effective landing pages to maximize click-through rates and conversions.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Launch & Monitor</h3>
+                        <p>Launching campaigns and implementing comprehensive tracking to monitor performance, identify opportunities, and make data-driven optimization decisions.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Optimization</h3>
+                        <p>Continuous optimization including bid adjustments, keyword refinement, ad copy testing, and quality score improvements to maximize campaign performance.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Analysis & Reporting</h3>
+                        <p>Regular performance analysis and detailed reporting to track ROI, identify trends, and provide actionable insights for ongoing campaign improvement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="tools-technologies" id="tools-technologies">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">Professional tools for exceptional Google Ads management</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category scroll-reveal">
+                    <h3>Google Ads Platform</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-google" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Google Ads</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-search" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Google Keyword Planner</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Google Analytics</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-tag" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Google Tag Manager</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-calculator" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Google Ads Editor</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Research & Analysis</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="20" width="60" height="60" rx="10" fill="#4ecdc4"/>
+                                <circle cx="50" cy="50" r="20" fill="white"/>
+                                <text x="50" y="65" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#4ecdc4" text-anchor="middle">SEMrush</text>
+                            </svg>
+                            <span>SEMrush</span>
+                        </div>
+                        <div class="tech-item">
+                            <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" fill="#ff6b35"/>
+                                <path d="M35 35 L65 35 L65 45 L50 55 L35 45 Z" fill="white"/>
+                                <text x="50" y="75" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#ff6b35" text-anchor="middle">Ahrefs</text>
+                            </svg>
+                            <span>Ahrefs</span>
+                        </div>
+                        <div class="tech-item">
+                            <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" fill="#0066ff"/>
+                                <circle cx="50" cy="50" r="35" fill="white"/>
+                                <circle cx="50" cy="50" r="25" fill="#0066ff"/>
+                                <text x="50" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">SpyFu</text>
+                            </svg>
+                            <span>SpyFu</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-eye" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>iSpionage</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-bullseye" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Keyword Tool</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Campaign Management</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-cogs" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Optmyzr</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-robot" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>WordStream</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-pie" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Kenshoo</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-sync" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Marin Software</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-tachometer-alt" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Acquisio</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Tracking & Analytics</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Google Analytics 4</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-tag" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>Conversion Tracking</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-mouse-pointer" style="font-size: 2rem; color: #0066ff;"></i>
+                            <span>Click Tracking</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-user" style="font-size: 2rem; color: #4ecdc4;"></i>
+                            <span>User Journey Tracking</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-calculator" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>ROI Calculator</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Drive Targeted Traffic and Conversions?</h2>
+                <p>Let our expert Google Ads specialists create and manage campaigns that maximize your ROI and grow your business.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                        Start Your Project
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="../services.html" class="cta-secondary">
+                        View All Services
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="../services.html#tech">Tech & Development</a></li>
+                        <li><a href="../services.html#design">Design & Creativity</a></li>
+                        <li><a href="../services.html#content">Writing & Content</a></li>
+                        <li><a href="../services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="../services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="../js/script.min.js" defer></script>
+    
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
+
+
+
+

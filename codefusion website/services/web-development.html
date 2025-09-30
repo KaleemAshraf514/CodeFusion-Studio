@@ -1,0 +1,1008 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Web Development Services | CodeFusion Studio</title>
+    <meta name="description" content="Professional web development services for modern, responsive websites and web applications. Expert developers creating scalable, high-performance digital solutions.">
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="web development, website development, custom web applications, responsive websites, web programming">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/services/web-development.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Web Development Services">
+    <meta property="og:description" content="Professional web development services for modern, responsive websites and web applications. Expert developers creating scalable, high-performance digital solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/services/web-development.html">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.jpg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Web Development Services">
+    <meta name="twitter:description" content="Professional web development services for modern, responsive websites and web applications. Expert developers creating scalable, high-performance digital solutions.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../codefusion logo.png">
+    <link rel="shortcut icon" type="image/png" href="../codefusion logo.png">
+    <link rel="apple-touch-icon" href="../codefusion logo.png">
+    
+    <!-- Fonts -->
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="../css/style.min.css" as="style">
+    <link rel="preload" href="../js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.min.css">
+    
+    <style>
+        /* Enhanced Animations */
+        .floating-text {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        .floating-text:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-text:nth-child(2) { top: 40%; right: 15%; animation-delay: 1s; }
+        .floating-text:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 2s; }
+        .floating-text:nth-child(4) { top: 60%; left: 5%; animation-delay: 3s; }
+        .floating-text:nth-child(5) { bottom: 20%; right: 10%; animation-delay: 4s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+            50% { transform: translateY(-20px) rotate(5deg); opacity: 0.3; }
+        }
+        
+        .creative-definition {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .creative-definition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="8" fill="rgba(255,255,255,0.1)">CODE</text></svg>') repeat;
+            opacity: 0.1;
+        }
+        
+        .definition-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .definition-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .definition-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .definition-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .definition-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .definition-feature i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #ffd700;
+        }
+        
+        .definition-feature h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+        
+        .definition-feature p {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+        
+        .enhanced-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .enhanced-stat {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .enhanced-stat:hover {
+            transform: translateY(-10px);
+        }
+        
+        .enhanced-stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .enhanced-stat-label {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+        
+        .tech-item {
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tech-item img {
+            transition: filter 0.3s ease;
+        }
+        
+        .tech-item:hover img {
+            filter: brightness(1.2) contrast(1.1);
+        }
+            /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-main-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .service-preview {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition {
+                padding: 2rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.8rem;
+            }
+            .overview-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .key-benefits ul {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .cta-section {
+                padding: 4rem 0;
+            }
+            .cta-content h2 {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            .cta-content p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            .cta-primary,
+            .cta-secondary {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-description {
+                font-size: 0.95rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.5rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .cta-content h2 {
+                font-size: 1.75rem;
+            }
+            .cta-content p {
+                font-size: 0.95rem;
+            }
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../services.html" class="nav-link active">Services</a>
+                <a href="../portfolio.html" class="nav-link">Portfolio</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Enhanced Background with Particles -->
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-server"></i>
+                </div>
+            </div>
+            <!-- Enhanced Floating Text -->
+            <div class="floating-text">React</div>
+            <div class="floating-text">Node.js</div>
+            <div class="floating-text">Python</div>
+            <div class="floating-text">PHP</div>
+            <div class="floating-text">MySQL</div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <!-- Enhanced Professional Badge -->
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="badge-text">Professional Web Development</span>
+                        </div>
+                        
+                        <!-- Enhanced Title with Typing Effect -->
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">MODERN</span>
+                                <br>
+                                <span class="title-highlight typing-text">Web Development</span>
+                            </span>
+                        </h1>
+                        
+                        <!-- Enhanced Description -->
+                        <p class="hero-description">
+                            Build powerful, scalable web applications that drive business growth. Our expert developers create modern, responsive websites and web applications using cutting-edge technologies and best practices. We transform your ideas into robust digital solutions that perform.
+                        </p>
+                        
+                        <!-- Enhanced CTA Buttons -->
+                        <div class="hero-cta">
+                            <a href="#service-overview" class="cta-primary">
+                                <span class="cta-text">Explore Service</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="../contact.html" class="cta-secondary">
+                                <span class="cta-text">Get Quote</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Enhanced Stats with Icons -->
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="95">
+                                <div class="stat-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Performance Score</div>
+                            </div>
+                            <div class="stat-item" data-target="250">
+                                <div class="stat-icon">
+                                    <i class="fas fa-code" aria-hidden="true"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Web Projects</div>
+                            </div>
+                            <div class="stat-item" data-target="24">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Hour Support</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced Right Side -->
+                    <div class="hero-right">
+                        <!-- Enhanced Service Preview Cards -->
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-globe"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Frontend Development</h4>
+                                <p>React & Vue.js</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-server"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Backend Development</h4>
+                                <p>Node.js & Python</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Responsive Design</h4>
+                                <p>Mobile-First</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-database"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Database Design</h4>
+                                <p>MySQL & MongoDB</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Enhanced scroll indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow" onclick="document.getElementById('service-overview').scrollIntoView({behavior: 'smooth'})">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview" id="service-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">What is Web Development?</h2>
+                <p class="section-subtitle">Professional web application development that creates powerful digital solutions</p>
+            </div>
+            
+            <!-- Creative Definition Section -->
+            <div class="creative-definition scroll-reveal">
+                <div class="definition-content">
+                    <h2 class="definition-title">The Art of Digital Architecture</h2>
+                    <p class="definition-text">
+                        Web development is the comprehensive process of building, creating, and maintaining websites and web applications. It's about transforming complex business requirements into elegant, functional digital solutions that users love to interact with. Our developers are architects of the digital world, crafting robust, scalable applications that drive business success.
+                    </p>
+                    
+                    <div class="definition-features">
+                        <div class="definition-feature">
+                            <i class="fas fa-cogs"></i>
+                            <h4>Full-Stack Expertise</h4>
+                            <p>We handle both frontend and backend development, ensuring seamless integration and optimal performance.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Responsive Design</h4>
+                            <p>Every website we build works perfectly across all devices, from desktops to smartphones.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Security-First</h4>
+                            <p>We implement industry-standard security practices to protect your data and users.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-rocket"></i>
+                            <h4>Performance Optimized</h4>
+                            <p>We optimize for speed and efficiency, ensuring your website loads quickly and performs flawlessly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-content scroll-reveal">
+                <h2>Professional Web Development Services</h2>
+                <p>Web development encompasses the entire process of creating websites and web applications, from initial planning and design to deployment and maintenance. Our expert developers use modern technologies and best practices to build robust, scalable solutions that meet your business objectives.</p>
+                
+                <p>We understand that great web development is more than just writing code. It's about understanding your business needs, user requirements, and technical constraints to create solutions that not only work flawlessly but also provide an exceptional user experience.</p>
+                
+                <p>Our web development services combine technical expertise with creative problem-solving to deliver applications that are both powerful and user-friendly. We use proven development methodologies, modern frameworks, and industry best practices to ensure your web application achieves your business goals.</p>
+                
+                <!-- Enhanced Stats Section -->
+                <div class="enhanced-stats">
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">95%</div>
+                        <div class="enhanced-stat-label">Performance Score</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">2.3x</div>
+                        <div class="enhanced-stat-label">Average Load Speed</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">24hr</div>
+                        <div class="enhanced-stat-label">Support Response</div>
+                    </div>
+                </div>
+                
+                <div class="key-benefits">
+                    <h3>Why Choose Our Web Development Services:</h3>
+                    <ul>
+                        <li><strong>Full-Stack Development:</strong> Complete frontend and backend development with seamless integration</li>
+                        <li><strong>Modern Technologies:</strong> Latest frameworks and tools for optimal performance and maintainability</li>
+                        <li><strong>Responsive Design:</strong> Mobile-first approach ensuring perfect display on all devices</li>
+                        <li><strong>SEO Optimized:</strong> Built with search engine optimization best practices</li>
+                        <li><strong>Security Focused:</strong> Industry-standard security measures to protect your data</li>
+                        <li><strong>Scalable Architecture:</strong> Built to grow with your business needs</li>
+                        <li><strong>Performance Optimized:</strong> Fast loading times and smooth user experience</li>
+                        <li><strong>Ongoing Support:</strong> Continuous maintenance and technical support</li>
+                        <li><strong>Cross-Browser Compatible:</strong> Works perfectly across all major browsers</li>
+                        <li><strong>Database Integration:</strong> Robust data management and storage solutions</li>
+                    </ul>
+                </div>
+            </div>
+                
+        </div>
+    </section>
+
+    <!-- Service Options -->
+    <section class="service-options" id="service-options">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Web Development Options</h2>
+                <p class="section-subtitle">Choose the perfect development solution for your business</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="option-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Modern, responsive user interfaces that engage users</p>
+                    <ul>
+                        <li>React.js Applications</li>
+                        <li>Vue.js Development</li>
+                        <li>Angular Solutions</li>
+                        <li>Progressive Web Apps</li>
+                        <li>Single Page Applications</li>
+                        <li>Interactive UI Components</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="option-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Robust server-side applications and APIs</p>
+                    <ul>
+                        <li>Node.js Applications</li>
+                        <li>Python Django/Flask</li>
+                        <li>PHP Laravel</li>
+                        <li>RESTful APIs</li>
+                        <li>GraphQL Services</li>
+                        <li>Microservices Architecture</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="option-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Design</h3>
+                    <p>Efficient data management and storage solutions</p>
+                    <ul>
+                        <li>MySQL Database Design</li>
+                        <li>MongoDB Implementation</li>
+                        <li>PostgreSQL Solutions</li>
+                        <li>Database Optimization</li>
+                        <li>Data Migration</li>
+                        <li>Backup & Recovery</li>
+                    </ul>
+                </div>
+                
+                                 <div class="option-card scroll-reveal" style="animation-delay: 0.4s;">
+                     <div class="option-icon">
+                         <i class="fas fa-cloud"></i>
+                     </div>
+                     <h3>E-commerce Solutions</h3>
+                     <p>Complete online store development and management</p>
+                     <ul>
+                         <li>Custom E-commerce Platforms</li>
+                         <li>Payment Gateway Integration</li>
+                         <li>Inventory Management</li>
+                         <li>Order Processing Systems</li>
+                         <li>Customer Management</li>
+                         <li>Analytics & Reporting</li>
+                     </ul>
+                 </div>
+                 
+                 <div class="option-card scroll-reveal" style="animation-delay: 0.5s;">
+                     <div class="option-icon">
+                         <i class="fab fa-wordpress"></i>
+                     </div>
+                     <h3>WordPress Development</h3>
+                     <p>Custom WordPress themes and plugins</p>
+                     <ul>
+                         <li>Custom WordPress Themes</li>
+                         <li>Plugin Development</li>
+                         <li>WordPress Customization</li>
+                         <li>E-commerce with WooCommerce</li>
+                         <li>WordPress Maintenance</li>
+                         <li>Performance Optimization</li>
+                     </ul>
+                 </div>
+                 
+                 <div class="option-card scroll-reveal" style="animation-delay: 0.6s;">
+                     <div class="option-icon">
+                         <i class="fas fa-shopping-cart"></i>
+                     </div>
+                     <h3>Shopify Development</h3>
+                     <p>Professional Shopify store development</p>
+                     <ul>
+                         <li>Custom Shopify Themes</li>
+                         <li>Shopify App Development</li>
+                         <li>Store Setup & Configuration</li>
+                         <li>Payment Integration</li>
+                         <li>Inventory Management</li>
+                         <li>SEO Optimization</li>
+                     </ul>
+                 </div>
+                 
+                 <div class="option-card scroll-reveal" style="animation-delay: 0.7s;">
+                     <div class="option-icon">
+                         <i class="fas fa-mobile-alt"></i>
+                     </div>
+                     <h3>Progressive Web Apps</h3>
+                     <p>Modern web applications with app-like experience</p>
+                     <ul>
+                         <li>PWA Development</li>
+                         <li>Offline Functionality</li>
+                         <li>Push Notifications</li>
+                         <li>App Store Deployment</li>
+                         <li>Cross-Platform Compatibility</li>
+                         <li>Performance Optimization</li>
+                     </ul>
+                 </div>
+                 
+                 <div class="option-card scroll-reveal" style="animation-delay: 0.8s;">
+                     <div class="option-icon">
+                         <i class="fas fa-chart-line"></i>
+                     </div>
+                     <h3>Web Applications</h3>
+                     <p>Custom web applications for business needs</p>
+                     <ul>
+                         <li>CRM Systems</li>
+                         <li>Project Management Tools</li>
+                         <li>Inventory Management Systems</li>
+                         <li>Booking & Scheduling Apps</li>
+                         <li>Analytics Dashboards</li>
+                         <li>API Development</li>
+                     </ul>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Our Web Development Process</h2>
+                <p class="section-subtitle">A systematic approach to creating exceptional web applications</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Requirements Analysis</h3>
+                        <p>We analyze your business requirements, user needs, and technical specifications to create a comprehensive development plan.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Architecture Design</h3>
+                        <p>We design the technical architecture, database schema, and system architecture to ensure scalability and performance.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Development & Testing</h3>
+                        <p>Our developers build your application using modern technologies while conducting thorough testing at each stage.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Deployment & Launch</h3>
+                        <p>We deploy your application to production servers and ensure everything is working perfectly before launch.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.5s;">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Maintenance & Support</h3>
+                        <p>We provide ongoing maintenance, updates, and technical support to keep your application running smoothly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="technologies" id="technologies">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">We use industry-leading technologies to build exceptional web applications</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category scroll-reveal">
+                    <h3>Frontend Technologies</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-react" style="font-size: 2rem; color: #61dafb;"></i>
+                            <span>React.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-vuejs" style="font-size: 2rem; color: #4fc08d;"></i>
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-angular" style="font-size: 2rem; color: #dd0031;"></i>
+                            <span>Angular</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-js-square" style="font-size: 2rem; color: #f7df1e;"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-html5" style="font-size: 2rem; color: #e34f26;"></i>
+                            <span>HTML5</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Backend Technologies</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-node-js" style="font-size: 2rem; color: #339933;"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-python" style="font-size: 2rem; color: #3776ab;"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-php" style="font-size: 2rem; color: #777bb4;"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-java" style="font-size: 2rem; color: #ed8b00;"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-code" style="font-size: 2rem; color: #007acc;"></i>
+                            <span>C#</span>
+                        </div>
+                    </div>
+                </div>
+                
+                                 <div class="tech-category scroll-reveal">
+                     <h3>Databases & Cloud</h3>
+                     <div class="tech-grid">
+                         <div class="tech-item">
+                             <i class="fas fa-database" style="font-size: 2rem; color: #4479a1;"></i>
+                             <span>MySQL</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fas fa-leaf" style="font-size: 2rem; color: #4db33d;"></i>
+                             <span>MongoDB</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-aws" style="font-size: 2rem; color: #ff9900;"></i>
+                             <span>AWS</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-google" style="font-size: 2rem; color: #4285f4;"></i>
+                             <span>Google Cloud</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-docker" style="font-size: 2rem; color: #2496ed;"></i>
+                             <span>Docker</span>
+                         </div>
+                     </div>
+                 </div>
+                 
+                 <div class="tech-category scroll-reveal">
+                     <h3>CMS & E-commerce</h3>
+                     <div class="tech-grid">
+                         <div class="tech-item">
+                             <i class="fab fa-wordpress" style="font-size: 2rem; color: #21759b;"></i>
+                             <span>WordPress</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-shopify" style="font-size: 2rem; color: #95bf47;"></i>
+                             <span>Shopify</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-joomla" style="font-size: 2rem; color: #f44321;"></i>
+                             <span>Joomla</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-drupal" style="font-size: 2rem; color: #0678be;"></i>
+                             <span>Drupal</span>
+                         </div>
+                         <div class="tech-item">
+                             <i class="fab fa-magento" style="font-size: 2rem; color: #f46f25;"></i>
+                             <span>Magento</span>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Build Your Web Application?</h2>
+                <p>Let our expert developers create a powerful, scalable web solution that drives your business forward.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                        Get Started Today
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="../services.html" class="cta-secondary">
+                        View All Services
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="../services.html#tech">Tech & Development</a></li>
+                        <li><a href="../services.html#design">Design & Creativity</a></li>
+                        <li><a href="../services.html#content">Writing & Content</a></li>
+                        <li><a href="../services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="../services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+447873740006</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="../js/script.min.js" defer></script>
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
+

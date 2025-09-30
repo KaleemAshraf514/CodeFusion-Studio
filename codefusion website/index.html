@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    
+    <!-- SEO Meta Tags -->
+    <title>CodeFusion Studio - Where Ideas Meet Code</title>
+    <meta name="description" content="CodeFusion Studio is your partner in digital innovation. We deliver effective digital solutions to help clients grow and stay competitive with 10+ years of experience in web development, mobile apps, and digital design.">
+    <meta name="keywords" content="web development, mobile app development, digital agency, software development, UI/UX design, digital solutions">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="CodeFusion Studio - Where Ideas Meet Code">
+    <meta property="og:description" content="CodeFusion Studio is your partner in digital innovation. We deliver effective digital solutions to help clients grow and stay competitive with 10+ years of experience in web development, mobile apps, and digital design.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.svg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CodeFusion Studio - Where Ideas Meet Code">
+    <meta name="twitter:description" content="CodeFusion Studio is your partner in digital innovation. We deliver effective digital solutions to help clients grow and stay competitive with 10+ years of experience in web development, mobile apps, and digital design.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.svg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="codefusion logo.png">
+    <link rel="shortcut icon" type="image/png" href="codefusion logo.png">
+    <link rel="apple-touch-icon" href="codefusion logo.png">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/style.min.css" as="style">
+    <link rel="preload" href="js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    
+    <!-- Fonts with display=swap for better performance -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons with integrity check -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.min.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "CodeFusion Studio",
+        "description": "Professional web development and digital solutions agency",
+        "url": "https://codefusionstudio.com",
+        "logo": "https://codefusionstudio.com/images/logo.png",
+        "sameAs": [
+            "https://linkedin.com/company/codefusion-studio",
+            "https://twitter.com/codefusionstudio"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+44-20-1234-5678",
+            "contactType": "customer service",
+            "areaServed": ["GB", "SA", "PK"],
+            "availableLanguage": ["English", "Arabic", "Urdu"]
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Flat 15, Shelduck Court, Pilot Close",
+            "addressLocality": "London",
+            "postalCode": "SE8 5PG",
+            "addressCountry": "GB"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" aria-label="CodeFusion Studio Home">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="index.html" class="nav-link active" role="menuitem" aria-current="page">Home</a>
+                <a href="about.html" class="nav-link" role="menuitem">About</a>
+                <a href="services.html" class="nav-link" role="menuitem">Services</a>
+                <a href="portfolio.html" class="nav-link" role="menuitem">Portfolio</a>
+                <a href="contact.html" class="nav-link" role="menuitem">Contact</a>
+                <a href="contact.html" class="nav-cta" role="menuitem">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle" role="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" role="banner">
+        <!-- Enhanced Background with Particles -->
+        <div class="hero-background" aria-hidden="true">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fas fa-palette" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <!-- Enhanced Professional Badge -->
+                        <div class="hero-badge">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <span class="badge-text">Award-Winning Digital Agency</span>
+                        </div>
+                        
+                        <!-- Enhanced Title with Typing Effect -->
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">We Create</span>
+                                <br>
+                                <span class="title-highlight typing-text">Digital Excellence</span>
+                            </span>
+                        </h1>
+                        
+                        <!-- Enhanced Description -->
+                        <p class="hero-description">
+                            Transforming ideas into powerful digital solutions. We deliver innovative web applications, mobile apps, and digital experiences that drive business growth and user engagement.
+                        </p>
+                        
+                        <!-- Enhanced CTA Buttons -->
+                        <div class="hero-cta">
+                            <a href="contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                                <span class="cta-text">Start Your Project</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="portfolio.html" class="cta-secondary">
+                                <span class="cta-text">View Our Work</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Enhanced Stats with Icons -->
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="150">
+                                <div class="stat-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Projects Delivered</div>
+                            </div>
+                            <div class="stat-item" data-target="10">
+                                <div class="stat-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-item" data-target="25">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Team Experts</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced Right Side -->
+                    <div class="hero-right">
+                        <!-- Enhanced Service Preview Cards -->
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-code" aria-hidden="true"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Web Development</h4>
+                                <p>Modern & Responsive</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Mobile Apps</h4>
+                                <p>Native & Cross-platform</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-palette"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>UI/UX Design</h4>
+                                <p>Beautiful & Functional</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Trust Indicators -->
+                        <div class="trust-indicators">
+                            <div class="trust-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>100% Secure</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-clock"></i>
+                                <span>24/7 Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview fade-in-on-scroll" id="services-preview">
+        <div class="container">
+            <div class="section-header fade-in-on-scroll">
+                <h2 class="section-title fade-in-on-scroll">Our Services</h2>
+                <p class="section-subtitle fade-in-on-scroll">Comprehensive digital solutions to help your business thrive</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-category="tech">
+                    <div class="service-icon">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                    </div>
+                    <h3>Tech & Development</h3>
+                    <p>Web development, mobile apps, custom software, and API integration</p>
+                    <ul class="service-features">
+                        <li>Web Development</li>
+                        <li>Mobile Apps</li>
+                        <li>E-commerce Stores</li>
+                        <li>API Integration</li>
+                    </ul>
+                    <a href="services.html#tech" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-category="design">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Design & Creativity</h3>
+                    <p>Professional design solutions for brands and digital experiences</p>
+                    <ul class="service-features">
+                        <li>Logo & Branding</li>
+                        <li>UI/UX Design</li>
+                        <li>Motion Graphics</li>
+                        <li>3D Animation</li>
+                    </ul>
+                    <a href="services.html#design" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-category="content">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Writing & Content</h3>
+                    <p>Creative content solutions that engage and convert your audience</p>
+                    <ul class="service-features">
+                        <li>Copywriting</li>
+                        <li>SEO Content</li>
+                        <li>Blog Writing</li>
+                        <li>Translation</li>
+                    </ul>
+                    <a href="services.html#content" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-category="marketing">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic marketing campaigns that drive growth and visibility</p>
+                    <ul class="service-features">
+                        <li>SEO Optimization</li>
+                        <li>Google Ads</li>
+                        <li>Social Media Ads</li>
+                        <li>Content Strategy</li>
+                    </ul>
+                    <a href="services.html#marketing" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-category="business">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business Support</h3>
+                    <p>Comprehensive business services to support your operations</p>
+                    <ul class="service-features">
+                        <li>Virtual Assistant</li>
+                        <li>Project Management</li>
+                        <li>Data Entry</li>
+                        <li>Lead Generation</li>
+                    </ul>
+                    <a href="services.html#business" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-category="finance">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Finance & Accounting</h3>
+                    <p>Professional financial services to manage your business finances</p>
+                    <ul class="service-features">
+                        <li>Bookkeeping</li>
+                        <li>Invoicing</li>
+                        <li>Budgeting</li>
+                        <li>Financial Reports</li>
+                    </ul>
+                    <a href="services.html#finance" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <a href="services.html" class="btn btn-primary">
+                    View All Services
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview" id="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose CodeFusion Studio?</h2>
+                    <p>With over 10 years of experience and 100+ successful projects, we've established ourselves as a trusted partner for businesses worldwide.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>High Client Retention Rate</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Global Clientele</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Agile & Transparent Process</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Excellent Communication</span>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="btn btn-secondary">
+                        Learn More About Us
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="CodeFusion Studio Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="portfolio-preview" id="portfolio-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Discover how we've helped businesses transform their digital presence</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2015&q=80" alt="E-commerce Platform">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>E-commerce Platform</h3>
+                                <p>Modern online store with advanced features</p>
+                                <a href="project1.html" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Mobile App">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Fitness Tracking App</h3>
+                                <p>Cross-platform mobile application</p>
+                                <a href="project2.html" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2064&q=80" alt="Brand Identity">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Brand Identity Design</h3>
+                                <p>Complete visual identity system</p>
+                                <a href="project3.html" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-cta">
+                <a href="portfolio.html" class="btn btn-primary">
+                    View All Projects
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss how our comprehensive services can help you achieve your digital goals and drive sustainable business growth.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    Get Started Today
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#tech">Tech & Development</a></li>
+                        <li><a href="services.html#design">Design & Creativity</a></li>
+                        <li><a href="services.html#content">Writing & Content</a></li>
+                        <li><a href="services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+447873740006</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top of page">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </a>
+
+    <!-- JavaScript with defer for better performance -->
+    <script src="js/script.min.js" defer></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

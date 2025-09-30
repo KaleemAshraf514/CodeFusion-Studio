@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <linearGradient id="spyfuGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ecdc4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle with gradient -->
+  <circle cx="30" cy="30" r="25" fill="url(#spyfuGradient)" opacity="0.9"/>
+  
+  <!-- Spy icon - magnifying glass with eye -->
+  <circle cx="30" cy="30" r="8" fill="none" stroke="white" stroke-width="2"/>
+  <line x1="38" y1="38" x2="45" y2="45" stroke="white" stroke-width="2"/>
+  
+  <!-- Eye symbol -->
+  <ellipse cx="30" cy="30" rx="4" ry="2" fill="white"/>
+  <circle cx="30" cy="30" r="1.5" fill="#0066ff"/>
+  
+  <!-- Text "SpyFu" -->
+  <text x="70" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">Spy</text>
+  <text x="70" y="45" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4ecdc4">Fu</text>
+  
+  <!-- Tagline -->
+  <text x="70" y="55" font-family="Arial, sans-serif" font-size="8" fill="#cccccc">Competitive Intelligence</text>
+</svg>

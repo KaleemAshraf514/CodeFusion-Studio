@@ -1,0 +1,1009 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Mobile App Development | CodeFusion Studio</title>
+    <meta name="description" content="Expert mobile app development for iOS and Android platforms. Create engaging, high-performance mobile applications that drive user engagement and business growth.">
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="mobile app development, iOS development, Android development, mobile applications, app programming">
+    <meta name="author" content="CodeFusion Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://codefusionstudio.com/services/mobile-app-development.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Mobile App Development">
+    <meta property="og:description" content="Expert mobile app development for iOS and Android platforms. Create engaging, high-performance mobile applications that drive user engagement and business growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codefusionstudio.com/services/mobile-app-development.html">
+    <meta property="og:image" content="https://codefusionstudio.com/images/og-image.jpg">
+    <meta property="og:site_name" content="CodeFusion Studio">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mobile App Development">
+    <meta name="twitter:description" content="Expert mobile app development for iOS and Android platforms. Create engaging, high-performance mobile applications that drive user engagement and business growth.">
+    <meta name="twitter:image" content="https://codefusionstudio.com/images/twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../codefusion logo.png">
+    <link rel="shortcut icon" type="image/png" href="../codefusion logo.png">
+    <link rel="apple-touch-icon" href="../codefusion logo.png">
+    
+    <!-- Fonts -->
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="../css/style.min.css" as="style">
+    <link rel="preload" href="../js/script.min.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.min.css">
+    
+    <style>
+        /* Enhanced Animations */
+        .floating-text {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        .floating-text:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-text:nth-child(2) { top: 40%; right: 15%; animation-delay: 1s; }
+        .floating-text:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 2s; }
+        .floating-text:nth-child(4) { top: 60%; left: 5%; animation-delay: 3s; }
+        .floating-text:nth-child(5) { bottom: 20%; right: 10%; animation-delay: 4s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+            50% { transform: translateY(-20px) rotate(5deg); opacity: 0.3; }
+        }
+        
+        .creative-definition {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .creative-definition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="8" fill="rgba(255,255,255,0.1)">APP</text></svg>') repeat;
+            opacity: 0.1;
+        }
+        
+        .definition-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .definition-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .definition-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .definition-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .definition-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .definition-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .definition-feature i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #ffd700;
+        }
+        
+        .definition-feature h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+        
+        .definition-feature p {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+        
+        .enhanced-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .enhanced-stat {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .enhanced-stat:hover {
+            transform: translateY(-10px);
+        }
+        
+        .enhanced-stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .enhanced-stat-label {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+        
+        .tech-item {
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tech-item img {
+            transition: filter 0.3s ease;
+        }
+        
+        .tech-item:hover img {
+            filter: brightness(1.2) contrast(1.1);
+        }
+            /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-main-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .service-preview {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition {
+                padding: 2rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.8rem;
+            }
+            .overview-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .key-benefits ul {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .cta-section {
+                padding: 4rem 0;
+            }
+            .cta-content h2 {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            .cta-content p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            .cta-primary,
+            .cta-secondary {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-description {
+                font-size: 0.95rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .creative-definition h2 {
+                font-size: 1.5rem;
+            }
+            .enhanced-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .cta-content h2 {
+                font-size: 1.75rem;
+            }
+            .cta-content p {
+                font-size: 0.95rem;
+            }
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <span>CodeFusion Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+                <a href="../services.html" class="nav-link active">Services</a>
+                <a href="../portfolio.html" class="nav-link">Portfolio</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../contact.html" class="nav-cta">Get Started</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Enhanced Background with Particles -->
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="subtle-pattern"></div>
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="0.5">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="floating-element" data-speed="0.3">
+                    <i class="fab fa-apple"></i>
+                </div>
+                <div class="floating-element" data-speed="0.7">
+                    <i class="fab fa-android"></i>
+                </div>
+            </div>
+            <!-- Enhanced Floating Text -->
+            <div class="floating-text">React Native</div>
+            <div class="floating-text">Flutter</div>
+            <div class="floating-text">Swift</div>
+            <div class="floating-text">Kotlin</div>
+            <div class="floating-text">Xamarin</div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-main-content">
+                    <div class="hero-left">
+                        <!-- Enhanced Professional Badge -->
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="badge-text">Professional Mobile Development</span>
+                        </div>
+                        
+                        <!-- Enhanced Title with Typing Effect -->
+                        <h1 class="hero-title">
+                            <span class="title-line">
+                                <span class="title-prefix">NATIVE</span>
+                                <br>
+                                <span class="title-highlight typing-text">Mobile App Development</span>
+                            </span>
+                        </h1>
+                        
+                        <!-- Enhanced Description -->
+                        <p class="hero-description">
+                            Create powerful, engaging mobile applications for iOS and Android platforms. Our expert developers build innovative, user-friendly apps that drive engagement and business growth. We transform your ideas into exceptional mobile experiences that users love.
+                        </p>
+                        
+                        <!-- Enhanced CTA Buttons -->
+                        <div class="hero-cta">
+                            <a href="#service-overview" class="cta-primary">
+                                <span class="cta-text">Explore Service</span>
+                                <i class="fas fa-arrow-right"></i>
+                                <div class="cta-glow"></div>
+                            </a>
+                            <a href="../contact.html" class="cta-secondary">
+                                <span class="cta-text">Get Quote</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <!-- Enhanced Stats with Icons -->
+                        <div class="hero-stats">
+                            <div class="stat-item" data-target="98">
+                                <div class="stat-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">App Store Rating</div>
+                            </div>
+                            <div class="stat-item" data-target="180">
+                                <div class="stat-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Mobile Apps</div>
+                            </div>
+                            <div class="stat-item" data-target="24">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Hour Support</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced Right Side -->
+                    <div class="hero-right">
+                        <!-- Enhanced Service Preview Cards -->
+                        <div class="service-preview">
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fab fa-apple"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>iOS Development</h4>
+                                <p>Swift & SwiftUI</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fab fa-android"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Android Development</h4>
+                                <p>Kotlin & Java</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>Cross-Platform</h4>
+                                <p>React Native & Flutter</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                            <div class="service-card enhanced-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-cloud"></i>
+                                    <div class="icon-glow"></div>
+                                </div>
+                                <h4>App Backend</h4>
+                                <p>APIs & Cloud Services</p>
+                                <div class="card-hover-effect"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Enhanced scroll indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow" onclick="document.getElementById('service-overview').scrollIntoView({behavior: 'smooth'})">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview" id="service-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">What is Mobile App Development?</h2>
+                <p class="section-subtitle">Professional mobile application development that creates engaging digital experiences</p>
+            </div>
+            
+            <!-- Creative Definition Section -->
+            <div class="creative-definition scroll-reveal">
+                <div class="definition-content">
+                    <h2 class="definition-title">The Art of Mobile Innovation</h2>
+                    <p class="definition-text">
+                        Mobile app development is the process of creating software applications that run on mobile devices. It's about crafting intuitive, high-performance applications that provide exceptional user experiences while meeting business objectives. Our developers specialize in creating apps that users love to use and businesses rely on for growth.
+                    </p>
+                    
+                    <div class="definition-features">
+                        <div class="definition-feature">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Native Performance</h4>
+                            <p>We build apps that leverage the full potential of each platform for optimal performance and user experience.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-users"></i>
+                            <h4>User-Centric Design</h4>
+                            <p>Every app is designed with the user in mind, ensuring intuitive navigation and engaging interactions.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Security First</h4>
+                            <p>We implement robust security measures to protect user data and ensure app integrity.</p>
+                        </div>
+                        <div class="definition-feature">
+                            <i class="fas fa-sync-alt"></i>
+                            <h4>Cross-Platform</h4>
+                            <p>We develop for both iOS and Android, ensuring your app reaches the maximum audience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-content scroll-reveal">
+                <h2>Professional Mobile App Development Services</h2>
+                <p>Mobile app development involves creating software applications specifically designed to run on mobile devices like smartphones and tablets. Our expert developers use cutting-edge technologies and best practices to build apps that not only function flawlessly but also provide exceptional user experiences.</p>
+                
+                <p>We understand that successful mobile apps require more than just technical expertise. They need intuitive design, seamless performance, and features that users actually want to use. Our development process focuses on creating apps that solve real problems and deliver measurable business value.</p>
+                
+                <p>Our mobile app development services combine technical excellence with creative innovation to deliver applications that stand out in crowded app stores. We use proven development methodologies, modern frameworks, and platform-specific best practices to ensure your app achieves success.</p>
+                
+                <!-- Enhanced Stats Section -->
+                <div class="enhanced-stats">
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">98%</div>
+                        <div class="enhanced-stat-label">App Store Rating</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">2.1x</div>
+                        <div class="enhanced-stat-label">User Engagement</div>
+                    </div>
+                    <div class="enhanced-stat">
+                        <div class="enhanced-stat-number">48hr</div>
+                        <div class="enhanced-stat-label">Support Response</div>
+                    </div>
+                </div>
+                
+                <div class="key-benefits">
+                    <h3>Why Choose Our Mobile App Development Services:</h3>
+                    <ul>
+                        <li><strong>Native Development:</strong> Platform-specific development for optimal performance and user experience</li>
+                        <li><strong>Cross-Platform Solutions:</strong> React Native and Flutter for cost-effective multi-platform development</li>
+                        <li><strong>UI/UX Excellence:</strong> Intuitive, engaging interfaces that users love to interact with</li>
+                        <li><strong>Performance Optimization:</strong> Fast, responsive apps that work smoothly on all devices</li>
+                        <li><strong>Security Implementation:</strong> Robust security measures to protect user data and app integrity</li>
+                        <li><strong>App Store Optimization:</strong> Strategic optimization for better discoverability and downloads</li>
+                        <li><strong>Backend Integration:</strong> Seamless integration with APIs, databases, and cloud services</li>
+                        <li><strong>Ongoing Support:</strong> Continuous maintenance, updates, and technical support</li>
+                        <li><strong>Analytics Integration:</strong> Comprehensive tracking and analytics for user behavior insights</li>
+                        <li><strong>Push Notifications:</strong> Strategic notification systems to boost user engagement</li>
+                    </ul>
+                </div>
+            </div>
+                
+        </div>
+    </section>
+
+    <!-- Service Options -->
+    <section class="service-options" id="service-options">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Mobile App Development Options</h2>
+                <p class="section-subtitle">Choose the perfect mobile development solution for your business</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="option-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>iOS App Development</h3>
+                    <p>Native iOS applications for iPhone and iPad</p>
+                    <ul>
+                        <li>Swift & SwiftUI Development</li>
+                        <li>Objective-C Applications</li>
+                        <li>iOS UI/UX Design</li>
+                        <li>App Store Optimization</li>
+                        <li>iOS Testing & QA</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="option-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>Android App Development</h3>
+                    <p>Native Android applications for smartphones and tablets</p>
+                    <ul>
+                        <li>Kotlin & Java Development</li>
+                        <li>Android UI/UX Design</li>
+                        <li>Google Play Optimization</li>
+                        <li>Android Testing & QA</li>
+                        <li>Performance Optimization</li>
+                        <li>Material Design Implementation</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="option-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Cross-Platform Development</h3>
+                    <p>Single codebase for multiple platforms</p>
+                    <ul>
+                        <li>React Native Development</li>
+                        <li>Flutter Applications</li>
+                        <li>Xamarin Solutions</li>
+                        <li>Ionic Framework</li>
+                        <li>Progressive Web Apps</li>
+                        <li>Hybrid App Development</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="option-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce Apps</h3>
+                    <p>Mobile shopping applications and marketplaces</p>
+                    <ul>
+                        <li>Online Store Apps</li>
+                        <li>Payment Integration</li>
+                        <li>Inventory Management</li>
+                        <li>Order Tracking</li>
+                        <li>Customer Reviews</li>
+                        <li>Analytics Dashboard</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.5s;">
+                    <div class="option-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Gaming Apps</h3>
+                    <p>Interactive mobile games and entertainment</p>
+                    <ul>
+                        <li>2D & 3D Game Development</li>
+                        <li>Unity & Unreal Engine</li>
+                        <li>Game Mechanics Design</li>
+                        <li>In-App Purchases</li>
+                        <li>Multiplayer Features</li>
+                        <li>Game Analytics</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.6s;">
+                    <div class="option-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Apps</h3>
+                    <p>Enterprise and business productivity applications</p>
+                    <ul>
+                        <li>CRM Mobile Apps</li>
+                        <li>Project Management Tools</li>
+                        <li>Inventory Management</li>
+                        <li>Employee Portals</li>
+                        <li>Reporting Dashboards</li>
+                        <li>Workflow Automation</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.7s;">
+                    <div class="option-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare Apps</h3>
+                    <p>Medical and wellness applications</p>
+                    <ul>
+                        <li>Telemedicine Platforms</li>
+                        <li>Health Tracking Apps</li>
+                        <li>Medical Records Management</li>
+                        <li>Appointment Scheduling</li>
+                        <li>Medication Reminders</li>
+                        <li>HIPAA Compliance</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card scroll-reveal" style="animation-delay: 0.8s;">
+                    <div class="option-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Transportation Apps</h3>
+                    <p>Mobility and transportation solutions</p>
+                    <ul>
+                        <li>Ride-Sharing Apps</li>
+                        <li>Navigation & Maps</li>
+                        <li>Fleet Management</li>
+                        <li>Public Transit Apps</li>
+                        <li>Parking Solutions</li>
+                        <li>Real-time Tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Our Mobile App Development Process</h2>
+                <p class="section-subtitle">A systematic approach to creating exceptional mobile applications</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery & Planning</h3>
+                        <p>We analyze your business requirements, target audience, and technical specifications to create a comprehensive app development strategy.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>UI/UX Design</h3>
+                        <p>We create intuitive, engaging user interfaces and user experience designs that ensure your app is both beautiful and functional.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Development & Testing</h3>
+                        <p>Our developers build your app using modern technologies while conducting thorough testing at each development stage.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>App Store Submission</h3>
+                        <p>We prepare and submit your app to the App Store and Google Play Store, ensuring compliance with all platform guidelines.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" style="animation-delay: 0.5s;">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Launch & Maintenance</h3>
+                        <p>We launch your app and provide ongoing maintenance, updates, and support to ensure continued success and user satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="technologies" id="technologies">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">We use industry-leading technologies to build exceptional mobile applications</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category scroll-reveal">
+                    <h3>iOS Development</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-swift" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Swift</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-code" style="font-size: 2rem; color: #007acc;"></i>
+                            <span>Objective-C</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-apple" style="font-size: 2rem; color: #000000;"></i>
+                            <span>SwiftUI</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #007acc;"></i>
+                            <span>UIKit</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cloud" style="font-size: 2rem; color: #ff6b35;"></i>
+                            <span>Core Data</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Android Development</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-android" style="font-size: 2rem; color: #3ddc84;"></i>
+                            <span>Kotlin</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-java" style="font-size: 2rem; color: #ed8b00;"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #3ddc84;"></i>
+                            <span>Jetpack Compose</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database" style="font-size: 2rem; color: #3ddc84;"></i>
+                            <span>Room Database</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cloud" style="font-size: 2rem; color: #3ddc84;"></i>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Cross-Platform Development</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fab fa-react" style="font-size: 2rem; color: #61dafb;"></i>
+                            <span>React Native</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #02569b;"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-microsoft" style="font-size: 2rem; color: #68217a;"></i>
+                            <span>Xamarin</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #3880ff;"></i>
+                            <span>Ionic</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-globe" style="font-size: 2rem; color: #4285f4;"></i>
+                            <span>Progressive Web Apps</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category scroll-reveal">
+                    <h3>Backend & Cloud Services</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <i class="fas fa-fire" style="font-size: 2rem; color: #ffca28;"></i>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-aws" style="font-size: 2rem; color: #ff9900;"></i>
+                            <span>AWS Mobile</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google" style="font-size: 2rem; color: #4285f4;"></i>
+                            <span>Google Cloud</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-node-js" style="font-size: 2rem; color: #339933;"></i>
+                            <span>Node.js APIs</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database" style="font-size: 2rem; color: #4479a1;"></i>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Build Your Mobile App?</h2>
+                <p>Let our expert developers create a powerful, engaging mobile application that drives your business forward.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="cta-primary" role="button" aria-label="Start your project with CodeFusion Studio">
+                        Get Started Today
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="../services.html" class="cta-secondary">
+                        View All Services
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <span>CodeFusion Studio</span>
+                    </div>
+                    <p>Where Ideas Meet Code. We deliver effective digital solutions to help clients grow and stay competitive in the modern digital landscape.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="../services.html#tech">Tech & Development</a></li>
+                        <li><a href="../services.html#design">Design & Creativity</a></li>
+                        <li><a href="../services.html#content">Writing & Content</a></li>
+                        <li><a href="../services.html#marketing">Digital Marketing</a></li>
+                        <li><a href="../services.html#business">Business Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@codefusionstudio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+447873740006</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 325 0675125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeFusion Studio. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-conditions.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/923250675125" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="../js/script.min.js" defer></script>
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
+
+
